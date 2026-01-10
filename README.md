@@ -27,10 +27,8 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ## 🛠️ Tools & Technologies
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas, NumPy
+- Matplotlib, Seaborn
 - Jupyter Notebook
 
 ---
@@ -47,7 +45,9 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 ## 📊 Key Insights
 - Perishable food categories contribute the highest proportion of total waste
 - Significant waste occurs during storage and handling stages
-- Improved forecasting and inventory control could substantially reduce losses
+- Average global food waste is ~127 kg per capita per year
+- Household waste is the dominant contributor
+- Data confidence varies considerably across countries
 
 ---
 
@@ -87,6 +87,7 @@ waste, emphasizing the need for targeted policy interventions and consumer aware
 - Predictive modeling for waste forecasting
 - Cost-based prioritization of waste reduction
 - Integration with real-time inventory systems
+- Improved forecasting and inventory control could substantially reduce losses
 
 ---
 
