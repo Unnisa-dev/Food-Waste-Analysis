@@ -51,22 +51,6 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
-## 📊 Key Visual Insights
-
-### Distribution of Food Waste per Capita
-![Distribution](images/food_waste_distribution.png)
-
-### Top 10 Countries by Food Waste
-![Top Countries](images/top10_countries_food_waste.png)
-
-### Regional Comparison
-![Region](images/region_wise_food_waste.png)
-
-### Contribution Breakdown
-![Contribution](images/food_waste_contribution.png)
-
----
-
 ## 🧠 Executive Summary
 This analysis highlights significant disparities in food waste generation across countries
 and regions. Household consumption emerges as the primary source of food waste globally.
