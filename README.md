@@ -67,6 +67,14 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
+## 🧠 Executive Summary
+This analysis highlights significant disparities in food waste generation across countries
+and regions. Household consumption emerges as the primary source of food waste globally.
+While some regions exhibit relatively controlled waste levels, others show excessive per-capita
+waste, emphasizing the need for targeted policy interventions and consumer awareness programs.
+
+---
+
 ## 💡 Business Impact
 - Supports sustainable operations
 - Enables waste reduction strategies
