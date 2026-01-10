@@ -1,5 +1,20 @@
 # Food Waste Analysis 📊
 
+## 📑 Table of Contents
+
+1. Project Overview  
+2. Dataset Description  
+3. Data Validation & Cleaning  
+4. Exploratory Data Analysis (EDA)  
+   - Distribution Analysis  
+   - Country-wise Comparison  
+   - Region-wise Comparison  
+   - Contribution Analysis  
+   - Confidence Level Analysis  
+5. Key Insights  
+6. Limitations & Assumptions  
+7. Conclusion  
+
 ## 📌 Project Overview
 Food waste is a critical global challenge with economic, environmental, and social implications.  
 This project performs an end-to-end exploratory data analysis (EDA) to identify key patterns and contributors to food waste, enabling data-driven recommendations for waste reduction.
