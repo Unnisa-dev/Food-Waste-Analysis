@@ -51,6 +51,22 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
+## 📊 Key Visual Insights
+
+### Distribution of Food Waste per Capita
+![Distribution](images/food_waste_distribution.png)
+
+### Top 10 Countries by Food Waste
+![Top Countries](images/top10_countries_food_waste.png)
+
+### Regional Comparison
+![Region](images/region_wise_food_waste.png)
+
+### Contribution Breakdown
+![Contribution](images/food_waste_contribution.png)
+
+---
+
 ## 💡 Business Impact
 - Supports sustainable operations
 - Enables waste reduction strategies
