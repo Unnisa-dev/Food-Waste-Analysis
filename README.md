@@ -66,6 +66,19 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
+## ⚠️ Limitations & Assumptions
+
+- The analysis is based on **estimated food waste data**, and confidence levels vary across countries.
+- Some regions have **limited or low-confidence data**, which may affect the accuracy of comparisons.
+- The dataset represents a **static snapshot** and does not capture time-based trends.
+- Socio-economic factors such as income levels, population size, and policy differences
+  were not explicitly modeled in this analysis.
+
+Despite these limitations, the analysis provides meaningful high-level insights
+into global food waste patterns and key contributing sectors.
+
+---
+
 ## 🧠 Executive Summary
 This analysis highlights significant disparities in food waste generation across countries
 and regions. Household consumption emerges as the primary source of food waste globally.
