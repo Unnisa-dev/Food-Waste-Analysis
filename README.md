@@ -1,4 +1,4 @@
-# Food Waste Analysis 📊
+# Food Waste Analysis 
 
 ##  Project Overview
 Food waste is a critical global challenge with economic, environmental, and social implications.  
