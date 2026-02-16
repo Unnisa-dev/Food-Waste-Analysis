@@ -1,12 +1,12 @@
 # Food Waste Analysis 📊
 
-## 📌 Project Overview
+##  Project Overview
 Food waste is a critical global challenge with economic, environmental, and social implications.  
 This project performs an end-to-end exploratory data analysis (EDA) to identify key patterns and contributors to food waste, enabling data-driven recommendations for waste reduction.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Analyze food waste distribution across categories
 - Identify major contributors to waste
 - Extract actionable insights for sustainability improvement
@@ -14,7 +14,7 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
-## 📂 Dataset
+##  Dataset
 - Source: Internship-provided dataset
 - Records: Structured tabular data
 - Key Features:
@@ -25,7 +25,7 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 - Python
 - Pandas, NumPy
 - Matplotlib, Seaborn
@@ -33,7 +33,7 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
-## 🔍 Key Analysis Steps
+##  Key Analysis Steps
 1. Data loading and validation
 2. Data cleaning and preprocessing
 3. Exploratory Data Analysis (EDA)
@@ -42,7 +42,7 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
-## 📊 Key Insights
+##  Key Insights
 - Perishable food categories contribute the highest proportion of total waste
 - Significant waste occurs during storage and handling stages
 - Average global food waste is ~127 kg per capita per year
@@ -51,7 +51,7 @@ This project performs an end-to-end exploratory data analysis (EDA) to identify 
 
 ---
 
-## ⚠️ Limitations & Assumptions
+##  Limitations & Assumptions
 
 - The analysis is based on **estimated food waste data**, and confidence levels vary across countries.
 - Some regions have **limited or low-confidence data**, which may affect the accuracy of comparisons.
@@ -64,7 +64,7 @@ into global food waste patterns and key contributing sectors.
 
 ---
 
-## 🧠 Executive Summary
+## Executive Summary
 This analysis highlights significant disparities in food waste generation across countries
 and regions. Household consumption emerges as the primary source of food waste globally.
 While some regions exhibit relatively controlled waste levels, others show excessive per-capita
@@ -72,7 +72,7 @@ waste, emphasizing the need for targeted policy interventions and consumer aware
 
 ---
 
-## 💡 Business Impact
+##  Business Impact
 - Supports sustainable operations
 - Enables waste reduction strategies
 - Improves cost efficiency
@@ -80,7 +80,7 @@ waste, emphasizing the need for targeted policy interventions and consumer aware
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 - Predictive modeling for waste forecasting
 - Cost-based prioritization of waste reduction
 - Integration with real-time inventory systems
@@ -88,6 +88,6 @@ waste, emphasizing the need for targeted policy interventions and consumer aware
 
 ---
 
-## 📎 Author
+##  Author
 **Habeeb Unnisa**  
 Aspiring Data Analyst | Python | Data Analytics
