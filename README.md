@@ -88,6 +88,7 @@ waste, emphasizing the need for targeted policy interventions and consumer aware
 
 ---
 
-##  Author
-**Habeeb Unnisa**  
-Aspiring Data Analyst | Python | Data Analytics
+## Project Contributors
+- Habeeb Unnisa
+- C Nandavardhan
+
